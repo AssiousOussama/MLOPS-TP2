@@ -1,0 +1,10 @@
+.venv/
+.git/
+**/__pycache__/
+.dvc/
+*.pyc
+data/
+mlruns/
+drift_report.html
+preuves/
+.pytest_cache/

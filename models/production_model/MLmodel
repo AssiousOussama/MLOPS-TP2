@@ -1,0 +1,25 @@
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.9.25
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.17.2
+model_size_bytes: 2590
+model_uuid: 11d8793cdaaf4487acd2fb2f2b53ea42
+signature:
+  inputs: '[{"type": "long", "name": "anciennete_mois", "required": true}, {"type":
+    "double", "name": "facture_mensuelle", "required": true}, {"type": "long", "name":
+    "appels_sav", "required": true}, {"type": "string", "name": "type_contrat", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2026-12-17 15:02:59.787274'
